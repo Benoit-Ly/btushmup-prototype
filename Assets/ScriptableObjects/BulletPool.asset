@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9343baffcc940204784c8b04da3560b4, type: 3}
+  m_Name: BulletPool
+  m_EditorClassIdentifier: 
+  m_PlayerBulletPrefab: {fileID: 5416968966723122501, guid: fc4720094160474438d19b3ad30b333f, type: 3}
+  m_EnemyBulletPrefab: {fileID: 9182659739308203724, guid: a00d935fb6ecafb4483cb2cd8c8884f2, type: 3}
