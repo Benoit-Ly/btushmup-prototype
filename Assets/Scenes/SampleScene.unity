@@ -785,6 +785,21 @@ PrefabInstance:
       propertyPath: managedReferences[0].OriginalLabel
       value: Particles Instantiation
       objectReference: {fileID: 0}
+    - target: {fileID: 5900331877185321214, guid: f2cfca9e95a828d449a9e08a1a9bdc1f,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5900331877185321214, guid: f2cfca9e95a828d449a9e08a1a9bdc1f,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7798527774007179782, guid: f2cfca9e95a828d449a9e08a1a9bdc1f,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7798527774007179782, guid: f2cfca9e95a828d449a9e08a1a9bdc1f,
         type: 3}
       propertyPath: m_Controller

@@ -163,12 +163,12 @@ TextureImporter:
       name: player-idle_0
       rect:
         serializedVersion: 2
-        x: 24
-        y: 1859
-        width: 300
-        height: 416
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 1764
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -185,12 +185,12 @@ TextureImporter:
       name: player-idle_1
       rect:
         serializedVersion: 2
-        x: 357
-        y: 1859
-        width: 306
-        height: 413
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 349
+        y: 1764
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -207,12 +207,12 @@ TextureImporter:
       name: player-idle_2
       rect:
         serializedVersion: 2
-        x: 695
-        y: 1859
-        width: 308
-        height: 411
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 698
+        y: 1764
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -229,12 +229,12 @@ TextureImporter:
       name: player-idle_3
       rect:
         serializedVersion: 2
-        x: 1036
-        y: 1858
-        width: 308
-        height: 413
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1047
+        y: 1764
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -251,12 +251,12 @@ TextureImporter:
       name: player-idle_4
       rect:
         serializedVersion: 2
-        x: 1383
-        y: 1859
-        width: 302
-        height: 415
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1396
+        y: 1764
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -273,12 +273,12 @@ TextureImporter:
       name: player-idle_5
       rect:
         serializedVersion: 2
-        x: 33
-        y: 1399
-        width: 291
-        height: 419
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 1323
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -295,12 +295,12 @@ TextureImporter:
       name: player-idle_6
       rect:
         serializedVersion: 2
-        x: 374
-        y: 1399
-        width: 290
-        height: 422
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 349
+        y: 1323
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -317,12 +317,12 @@ TextureImporter:
       name: player-idle_7
       rect:
         serializedVersion: 2
-        x: 714
-        y: 1399
-        width: 290
-        height: 422
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 698
+        y: 1323
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -339,12 +339,12 @@ TextureImporter:
       name: player-idle_8
       rect:
         serializedVersion: 2
-        x: 1054
-        y: 1399
-        width: 290
-        height: 422
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1047
+        y: 1323
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -361,12 +361,12 @@ TextureImporter:
       name: player-idle_9
       rect:
         serializedVersion: 2
-        x: 1394
-        y: 1399
-        width: 290
-        height: 421
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1396
+        y: 1323
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -383,12 +383,12 @@ TextureImporter:
       name: player-idle_10
       rect:
         serializedVersion: 2
-        x: 26
-        y: 938
-        width: 298
-        height: 417
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 882
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -405,12 +405,12 @@ TextureImporter:
       name: player-idle_11
       rect:
         serializedVersion: 2
-        x: 358
-        y: 938
-        width: 306
-        height: 414
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 349
+        y: 882
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -428,11 +428,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 698
-        y: 938
-        width: 306
-        height: 411
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 882
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -449,12 +449,12 @@ TextureImporter:
       name: player-idle_13
       rect:
         serializedVersion: 2
-        x: 1039
-        y: 938
-        width: 304
-        height: 415
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1047
+        y: 882
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -471,12 +471,12 @@ TextureImporter:
       name: player-idle_14
       rect:
         serializedVersion: 2
-        x: 1387
-        y: 938
-        width: 297
-        height: 416
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1396
+        y: 882
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -493,12 +493,12 @@ TextureImporter:
       name: player-idle_15
       rect:
         serializedVersion: 2
-        x: 33
-        y: 479
-        width: 291
-        height: 420
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 441
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -515,12 +515,12 @@ TextureImporter:
       name: player-idle_16
       rect:
         serializedVersion: 2
-        x: 373
-        y: 479
-        width: 291
-        height: 422
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 349
+        y: 441
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -537,12 +537,12 @@ TextureImporter:
       name: player-idle_17
       rect:
         serializedVersion: 2
-        x: 714
-        y: 479
-        width: 289
-        height: 422
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 698
+        y: 441
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -559,12 +559,12 @@ TextureImporter:
       name: player-idle_18
       rect:
         serializedVersion: 2
-        x: 1054
-        y: 479
-        width: 289
-        height: 421
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1047
+        y: 441
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -581,12 +581,12 @@ TextureImporter:
       name: player-idle_19
       rect:
         serializedVersion: 2
-        x: 1392
-        y: 479
-        width: 292
-        height: 418
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1396
+        y: 441
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -603,12 +603,12 @@ TextureImporter:
       name: player-idle_20
       rect:
         serializedVersion: 2
-        x: 24
-        y: 19
-        width: 300
-        height: 415
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 349
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
