@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: eade61aa9de98444a9b77a36a5fbe47e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5591592987378696969
+    second: player-kick3_0
+  - first:
+      213: 4639635357811726880
+    second: player-kick3_1
+  - first:
+      213: 968932266678188294
+    second: player-kick3_2
+  - first:
+      213: 7518149673752097364
+    second: player-kick3_3
+  - first:
+      213: -929325530420704561
+    second: player-kick3_4
+  - first:
+      213: 4456431210512003968
+    second: player-kick3_5
+  - first:
+      213: 7800697586682980866
+    second: player-kick3_6
+  - first:
+      213: 5912237486265564694
+    second: player-kick3_7
+  - first:
+      213: 1597011572794113539
+    second: player-kick3_8
+  - first:
+      213: 2155322056911332582
+    second: player-kick3_9
+  - first:
+      213: -4538333090434192329
+    second: player-kick3_10
+  - first:
+      213: 6779363732185409806
+    second: player-kick3_11
+  - first:
+      213: 5578939508563753484
+    second: player-kick3_12
+  - first:
+      213: 4211933010909071446
+    second: player-kick3_13
+  - first:
+      213: -6035387380834976447
+    second: player-kick3_14
+  - first:
+      213: 2852622314787844712
+    second: player-kick3_15
+  - first:
+      213: 3947675894240118148
+    second: player-kick3_16
+  - first:
+      213: 6909947757743260883
+    second: player-kick3_17
+  - first:
+      213: -7794536477328527248
+    second: player-kick3_18
+  - first:
+      213: -8751173629041491734
+    second: player-kick3_19
+  - first:
+      213: -3233730682051461837
+    second: player-kick3_20
+  - first:
+      213: 6933468437553721218
+    second: player-kick3_21
+  - first:
+      213: -7584797413801570082
+    second: player-kick3_22
+  - first:
+      213: -7285192943673180959
+    second: player-kick3_23
+  - first:
+      213: 3748670325454450581
+    second: player-kick3_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: player-kick3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1768
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903c54d4234599d40800000000000000
+      internalID: 5591592987378696969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_1
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1768
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ad5bda6cb436040800000000000000
+      internalID: 4639635357811726880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_2
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1768
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60974ce43c6527d00800000000000000
+      internalID: 968932266678188294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_3
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 1768
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4527630ab45d55860800000000000000
+      internalID: 7518149673752097364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_4
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 1768
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca82969a5f5a13f0800000000000000
+      internalID: -929325530420704561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1326
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0833884239c68dd30800000000000000
+      internalID: 4456431210512003968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_6
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1326
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a6c7e0025a14c60800000000000000
+      internalID: 7800697586682980866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_7
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1326
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e7b9c5bac7c0250800000000000000
+      internalID: 5912237486265564694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_8
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 1326
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30eb49a6099b92610800000000000000
+      internalID: 1597011572794113539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_9
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 1326
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4a3cacdfd39ed10800000000000000
+      internalID: 2155322056911332582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 884
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ce440791a9401c0800000000000000
+      internalID: -4538333090434192329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_11
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 884
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09e3145563251e50800000000000000
+      internalID: 6779363732185409806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_12
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 884
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ab55facef5c6d40800000000000000
+      internalID: 5578939508563753484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_13
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 884
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6580af4f1cac37a30800000000000000
+      internalID: 4211933010909071446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_14
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 884
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14db47b672ffd3ca0800000000000000
+      internalID: -6035387380834976447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 442
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8623847a1ec869720800000000000000
+      internalID: 2852622314787844712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_16
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 442
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4850e846f46f8c630800000000000000
+      internalID: 3947675894240118148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_17
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 442
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d44bcc00e015ef50800000000000000
+      internalID: 6909947757743260883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_18
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 442
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07032000f5e34d390800000000000000
+      internalID: -7794536477328527248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_19
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 442
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0473933f59d8680800000000000000
+      internalID: -8751173629041491734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d7a05e31b7f13d0800000000000000
+      internalID: -3233730682051461837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_21
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 0
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fa5c11fc0a83060800000000000000
+      internalID: 6933468437553721218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_22
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 0
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed05e0920f26db690800000000000000
+      internalID: -7584797413801570082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_23
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 0
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec7d28cd9bc5ea90800000000000000
+      internalID: -7285192943673180959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player-kick3_24
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 0
+        width: 604
+        height: 442
+      alignment: 9
+      pivot: {x: 0.4354334, y: 0.06078605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fa2c8bcc3f50430800000000000000
+      internalID: 3748670325454450581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b8ff6c3e9a35834682cc49e16d31229
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      player-kick3_0: 5591592987378696969
+      player-kick3_1: 4639635357811726880
+      player-kick3_10: -4538333090434192329
+      player-kick3_11: 6779363732185409806
+      player-kick3_12: 5578939508563753484
+      player-kick3_13: 4211933010909071446
+      player-kick3_14: -6035387380834976447
+      player-kick3_15: 2852622314787844712
+      player-kick3_16: 3947675894240118148
+      player-kick3_17: 6909947757743260883
+      player-kick3_18: -7794536477328527248
+      player-kick3_19: -8751173629041491734
+      player-kick3_2: 968932266678188294
+      player-kick3_20: -3233730682051461837
+      player-kick3_21: 6933468437553721218
+      player-kick3_22: -7584797413801570082
+      player-kick3_23: -7285192943673180959
+      player-kick3_24: 3748670325454450581
+      player-kick3_3: 7518149673752097364
+      player-kick3_4: -929325530420704561
+      player-kick3_5: 4456431210512003968
+      player-kick3_6: 7800697586682980866
+      player-kick3_7: 5912237486265564694
+      player-kick3_8: 1597011572794113539
+      player-kick3_9: 2155322056911332582
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

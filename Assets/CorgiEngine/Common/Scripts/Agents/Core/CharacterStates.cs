@@ -51,7 +51,10 @@ namespace MoreMountains.CorgiEngine
 			FollowingPath,
 			LedgeHanging,
 			LedgeClimbing,
-			Rolling
-		}
+			Rolling,
+
+			// CUSTOM in BTUSHMUP
+			Attacking
+        }
 	}
 }
