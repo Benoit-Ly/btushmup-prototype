@@ -1,22 +1,25 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-public class AttackAnimationsEventHandler : MonoBehaviour
+namespace BTUSHMUP
 {
-    // Events
-    [SerializeField]
-    private UnityEvent OnComboAvailableEvent;
-    [SerializeField]
-    private UnityEvent OnAttackAnimationEndEvent;
-
-    // TODO: Only allow combos if the first attack hits an enemy.
-    public void CallComboAvailable()
+    public class AttackAnimationsEventHandler : MonoBehaviour
     {
-        OnComboAvailableEvent.Invoke();
-    }
+        // Events
+        [SerializeField]
+        private UnityEvent OnComboAvailableEvent;
+        [SerializeField]
+        private UnityEvent OnAttackAnimationEndEvent;
 
-    public void CallAttackAnimationEnd()
-    {
-        OnAttackAnimationEndEvent.Invoke();
+        // TODO: Only allow combos if the first attack hits an enemy.
+        public void CallComboAvailable()
+        {
+            OnComboAvailableEvent.Invoke();
+        }
+
+        public void CallAttackAnimationEnd()
+        {
+            OnAttackAnimationEndEvent.Invoke();
+        }
     }
 }

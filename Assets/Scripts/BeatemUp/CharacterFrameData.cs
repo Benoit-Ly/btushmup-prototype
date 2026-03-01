@@ -1,0 +1,78 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace BTUSHMUP
+{
+    public class CharacterFrameData : MonoBehaviour
+    {
+        [Serializable]
+        public struct HitBoxData
+        {
+            public bool IsActive;
+            public Vector2 Position;
+            public Vector2 Size;
+        }
+
+        [Serializable]
+        public struct HurtBoxData
+        {
+            public Vector2 Position;
+            public Vector2 Size;
+        }
+
+        [SerializeField] private HitBoxData m_HitBox;
+        [SerializeField] private HurtBoxData m_HurtBox;
+
+        public HitBoxData HitBox
+        {
+            get { return m_HitBox; } 
+        }
+        public HurtBoxData HurtBox
+        {             
+            get { return m_HurtBox; }
+        }
+
+        public HurtBoxData GetHurtBoxInWorldTransform()
+        {
+            return new HurtBoxData
+            {
+                Position = transform.TransformPoint(m_HurtBox.Position),
+                Size = transform.TransformVector(m_HurtBox.Size)
+            };
+        }
+
+        public HitBoxData GetHitBoxInWorldTransform()
+        {
+            return new HitBoxData
+            {
+                IsActive = m_HitBox.IsActive,
+                Position = transform.TransformPoint(m_HitBox.Position),
+                Size = transform.TransformVector(m_HitBox.Size)
+            };
+        }
+
+        private void OnDrawGizmos()
+        {
+            // Using local matrix
+            Gizmos.matrix = transform.localToWorldMatrix;
+
+            // Draw hitboxes in red
+            if (m_HitBox.IsActive)
+            {
+                Gizmos.color = Color.red;
+                Gizmos.DrawWireCube(m_HitBox.Position, m_HitBox.Size);
+
+                Gizmos.color = new Color(1, 0, 0, 0.5f); // Semi-transparent red
+                Gizmos.DrawCube(m_HitBox.Position, m_HitBox.Size);
+            }
+
+            // Draw hurtboxes in blue
+            Gizmos.color = Color.blue;
+            Gizmos.DrawWireCube(m_HurtBox.Position, m_HurtBox.Size);
+
+            Gizmos.color = new Color(0, 0, 1, 0.5f); // Semi-transparent blue
+            Gizmos.DrawCube(m_HurtBox.Position, m_HurtBox.Size);
+        }
+    }
+}
