@@ -73,6 +73,7 @@ namespace BTUSHMUP
 
         public void OnAttackAnimationEnd()
         {
+            m_CanAttack = true;
             MMAnimatorExtensions.UpdateAnimatorBool(_animator, m_AttackStateParameter, false, _character._animatorParameters);
         }
     }
