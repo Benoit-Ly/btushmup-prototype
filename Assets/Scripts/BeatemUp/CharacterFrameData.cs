@@ -12,6 +12,11 @@ namespace BTUSHMUP
             public bool IsActive;
             public Vector2 Position;
             public Vector2 Size;
+
+            public float Damage;
+            public bool IsKnockback;
+
+            public float FreezeFramesDuration;
         }
 
         [Serializable]

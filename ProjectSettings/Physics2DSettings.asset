@@ -3,7 +3,7 @@
 --- !u!19 &1
 Physics2DSettings:
   m_ObjectHideFlags: 0
-  serializedVersion: 6
+  serializedVersion: 11
   m_Gravity: {x: 0, y: -30}
   m_DefaultMaterial: {fileID: 0}
   m_VelocityIterations: 8
@@ -53,4 +53,5 @@ Physics2DSettings:
   m_ReuseCollisionCallbacks: 1
   m_AutoSyncTransforms: 0
   m_GizmoOptions: 10
-  m_LayerCollisionMatrix: c9bf97ffc80000e0c80000e0ffffffffc83200e0c80000e0bf4000e0ffffffff893f97ff99bd97fe893f87eb893f83fb993f97fe99bf97fec80000e0892280f1893f96ff893f97ff893787fb880000e0893383ed880000e0880000e089bf97ff898d97ff893f87ff893393e3893f97fb89bb87ebffffffffffffffffffffffff
+  m_LayerCollisionMatrix: 09bf97ff080000e0080000e0ffffffff083200e0080000e0884000e0484000e0093f97ff19bd97fe093f87eb093f83fb193f97fe19bf97fec80000e0092280f1093f96ff093f97ff093787fb080000e0093383ed080000e0080000e009bf97ff098d97ff093f87ff093393e3093f97fb09bb87ebffffffffffffffffffffffff
+  m_PhysicsLowLevelSettings: {fileID: 0}

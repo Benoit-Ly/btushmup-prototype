@@ -5446,10 +5446,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd684140e0b1ee74ca6d214a75f294b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  m_Owner: {fileID: 119040}
   m_FrameData: {fileID: 6367268825465546014}
-  OnHit:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &945917503814693031
 GameObject:
   m_ObjectHideFlags: 0
@@ -6278,6 +6276,8 @@ MonoBehaviour:
     IsActive: 0
     Position: {x: 0, y: 0}
     Size: {x: 1, y: 1}
+    Damage: 0
+    IsKnockback: 0
   m_HurtBox:
     Position: {x: 0, y: 0}
     Size: {x: 0, y: 0}
@@ -6372,4 +6372,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee37efd5939ef9c43a3c856fba5c5ddb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  TargetLayerMask:
+    serializedVersion: 2
+    m_Bits: 64
+  ApplyDamageOnTriggerEnter: 1
+  ApplyDamageOnTriggerStay: 0
+  MinDamageCaused: 10
+  MaxDamageCaused: 10
+  TypedDamages: []
+  DamageCausedKnockbackType: 1
+  DamageCausedKnockbackDirection: 0
+  DamageCausedKnockbackForce: {x: 10, y: 2}
+  InvincibilityDuration: 0.5
+  RepeatDamageOverTime: 0
+  AmountOfRepeats: 3
+  DurationBetweenRepeats: 1
+  DamageOverTimeInterruptible: 1
+  RepeatedDamageType: {fileID: 0}
+  DamageTakenEveryTime: 0
+  DamageTakenDamageable: 0
+  DamageTakenNonDamageable: 0
+  DamageTakenKnockbackType: 0
+  DamageTakenKnockbackDirection: 0
+  DamageTakenKnockbackForce: {x: 0, y: 0}
+  DamageTakenInvincibilityDuration: 0.5
+  HitDamageableFeedback: {fileID: 0}
+  HitNonDamageableFeedback: {fileID: 0}
+  FreezeFramesOnHitDuration: 0
+  Owner: {fileID: 0}
+  m_HitboxOwner: {fileID: 119040}
   m_FrameData: {fileID: 6367268825465546014}

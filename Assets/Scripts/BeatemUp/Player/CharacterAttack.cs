@@ -7,6 +7,9 @@ namespace BTUSHMUP
 {
     public class CharacterAttack : CharacterAbility
     {
+        // Hitbox reference
+        [SerializeField] private CharacterHitbox m_Hitbox;
+
         // Input
         Rewired.Player m_PlayerInput;
 
@@ -75,6 +78,27 @@ namespace BTUSHMUP
         {
             m_CanAttack = true;
             MMAnimatorExtensions.UpdateAnimatorBool(_animator, m_AttackStateParameter, false, _character._animatorParameters);
+        }
+
+        protected override void OnEnable()
+        {
+            base.OnEnable();
+
+            Debug.Log("Enabling CharacterAttack and subscribing to hitbox events.");
+
+            if (m_Hitbox)
+            {
+                m_Hitbox.OnHit += OnComboAvailable;
+            }
+        }
+
+        protected override void OnDisable()
+        {
+            base.OnDisable();
+            if (m_Hitbox)
+            {
+                m_Hitbox.OnHit -= OnComboAvailable;
+            }
         }
     }
 }

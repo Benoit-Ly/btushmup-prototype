@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: 4391a5126ab023b4997f88f39571b96d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7706526674075797795
+    second: enemy-idle_0
+  - first:
+      213: 7715165114217936698
+    second: enemy-idle_1
+  - first:
+      213: -797263939817722765
+    second: enemy-idle_2
+  - first:
+      213: -4388736222860576501
+    second: enemy-idle_3
+  - first:
+      213: -349689048539658696
+    second: enemy-idle_4
+  - first:
+      213: -1260319338571211111
+    second: enemy-idle_5
+  - first:
+      213: 5449791650067076524
+    second: enemy-idle_6
+  - first:
+      213: 2345782681283303128
+    second: enemy-idle_7
+  - first:
+      213: -7155906127249555898
+    second: enemy-idle_8
+  - first:
+      213: -6198076509875014776
+    second: enemy-idle_9
+  - first:
+      213: 6112428285178856807
+    second: enemy-idle_10
+  - first:
+      213: 2723155805598993598
+    second: enemy-idle_11
+  - first:
+      213: -6465170047079673650
+    second: enemy-idle_12
+  - first:
+      213: 5907236069764311649
+    second: enemy-idle_13
+  - first:
+      213: 7483317435280706928
+    second: enemy-idle_14
+  - first:
+      213: -1138256006438914364
+    second: enemy-idle_15
+  - first:
+      213: 5609602934867531019
+    second: enemy-idle_16
+  - first:
+      213: 2446019651339369202
+    second: enemy-idle_17
+  - first:
+      213: -987676017941275993
+    second: enemy-idle_18
+  - first:
+      213: 5064407630344251390
+    second: enemy-idle_19
+  - first:
+      213: 7525568672609899139
+    second: enemy-idle_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy-idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1428
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6b3a322daec0590800000000000000
+      internalID: -7706526674075797795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_1
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1428
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3732707bc5c11b60800000000000000
+      internalID: 7715165114217936698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_2
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1428
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cafeabbac8fe4f0800000000000000
+      internalID: -797263939817722765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_3
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 1428
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09718768a31813c0800000000000000
+      internalID: -4388736222860576501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_4
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1428
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83603ffb9a7a52bf0800000000000000
+      internalID: -349689048539658696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1071
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e58e03d32728ee0800000000000000
+      internalID: -1260319338571211111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_6
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1071
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5532aa1ac81ab40800000000000000
+      internalID: 5449791650067076524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1071
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6972e8be4ed8020800000000000000
+      internalID: 2345782681283303128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_8
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 1071
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ebf377a4d11bc90800000000000000
+      internalID: -7155906127249555898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_9
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1071
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883f43ac0420cf9a0800000000000000
+      internalID: -6198076509875014776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 714
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765c22de325b3d450800000000000000
+      internalID: 6112428285178856807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_11
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 714
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc45ccf6c79ac520800000000000000
+      internalID: 2723155805598993598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_12
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 714
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0125b981a1746a0800000000000000
+      internalID: -6465170047079673650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_13
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 714
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a2da658e7baf150800000000000000
+      internalID: 5907236069764311649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_14
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 714
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07dc46f1f851ad760800000000000000
+      internalID: 7483317435280706928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 357
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6f0c0613a1430f0800000000000000
+      internalID: -1138256006438914364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_16
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 357
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0594c7f52059dd40800000000000000
+      internalID: 5609602934867531019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_17
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 357
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa35bfc9e102f120800000000000000
+      internalID: 2446019651339369202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_18
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 357
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa107505e11b42f0800000000000000
+      internalID: -987676017941275993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_19
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 357
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7627c48e3684640800000000000000
+      internalID: 5064407630344251390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy-idle_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 470
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3702417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38298b7e5d0307860800000000000000
+      internalID: 7525568672609899139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 134454fa541f60a4891a9fa5f8e0444a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":470.0,"y":357.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.3702417016029358,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      enemy-idle_0: -7706526674075797795
+      enemy-idle_1: 7715165114217936698
+      enemy-idle_10: 6112428285178856807
+      enemy-idle_11: 2723155805598993598
+      enemy-idle_12: -6465170047079673650
+      enemy-idle_13: 5907236069764311649
+      enemy-idle_14: 7483317435280706928
+      enemy-idle_15: -1138256006438914364
+      enemy-idle_16: 5609602934867531019
+      enemy-idle_17: 2446019651339369202
+      enemy-idle_18: -987676017941275993
+      enemy-idle_19: 5064407630344251390
+      enemy-idle_2: -797263939817722765
+      enemy-idle_20: 7525568672609899139
+      enemy-idle_3: -4388736222860576501
+      enemy-idle_4: -349689048539658696
+      enemy-idle_5: -1260319338571211111
+      enemy-idle_6: 5449791650067076524
+      enemy-idle_7: 2345782681283303128
+      enemy-idle_8: -7155906127249555898
+      enemy-idle_9: -6198076509875014776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

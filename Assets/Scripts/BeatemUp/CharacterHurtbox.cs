@@ -1,26 +1,30 @@
 using UnityEngine;
-using UnityEngine.Events;
 using UnityEngine.Assertions;
 
 namespace BTUSHMUP
 {
     public class CharacterHurtbox : MonoBehaviour
     {
+        // Owner
+        [SerializeField] private GameObject m_Owner;
+        public GameObject Owner
+        {
+            get { return m_Owner; }
+        }
+
         // Frame Data object reference
         [SerializeField] private CharacterFrameData m_FrameData;
 
         // Components
         BoxCollider2D m_Collider;
 
-        // Events
-        [SerializeField] private UnityEvent OnHit;
-
         private void Awake()
         {
             m_Collider = GetComponent<BoxCollider2D>();
 
-            Assert.IsNotNull(m_Collider);
-            Assert.IsNotNull(m_FrameData);
+            Assert.IsNotNull(m_Owner, "Owner GameObject reference is missing.");
+            Assert.IsNotNull(m_Collider, "BoxCollider2D component is missing.");
+            Assert.IsNotNull(m_FrameData, "CharacterFrameData is not assigned.");
         }
 
         private void Update()
@@ -28,11 +32,6 @@ namespace BTUSHMUP
             CharacterFrameData.HurtBoxData scaledHurtBox = m_FrameData.GetHurtBoxInWorldTransform();
             m_Collider.offset = transform.InverseTransformPoint(scaledHurtBox.Position);
             m_Collider.size = transform.InverseTransformVector(scaledHurtBox.Size);
-        }
-
-        private void OnTriggerEnter2D(Collider2D collision)
-        {
-            OnHit.Invoke();
         }
     }
 }
