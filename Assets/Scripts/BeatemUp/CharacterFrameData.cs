@@ -40,21 +40,20 @@ namespace BTUSHMUP
 
         public HurtBoxData GetHurtBoxInWorldTransform()
         {
-            return new HurtBoxData
-            {
-                Position = transform.TransformPoint(m_HurtBox.Position),
-                Size = transform.TransformVector(m_HurtBox.Size)
-            };
+            HurtBoxData WorldHurtbox = m_HurtBox;
+            WorldHurtbox.Position = transform.TransformPoint(m_HurtBox.Position);
+            WorldHurtbox.Size = transform.TransformVector(m_HurtBox.Size);
+
+            return WorldHurtbox;
         }
 
         public HitBoxData GetHitBoxInWorldTransform()
         {
-            return new HitBoxData
-            {
-                IsActive = m_HitBox.IsActive,
-                Position = transform.TransformPoint(m_HitBox.Position),
-                Size = transform.TransformVector(m_HitBox.Size)
-            };
+            HitBoxData WorldHitbox = m_HitBox;
+            WorldHitbox.Position = transform.TransformPoint(m_HitBox.Position);
+            WorldHitbox.Size = transform.TransformVector(m_HitBox.Size);
+
+            return WorldHitbox;
         }
 
         private void OnDrawGizmos()

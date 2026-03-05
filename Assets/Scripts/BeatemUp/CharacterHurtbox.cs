@@ -6,8 +6,8 @@ namespace BTUSHMUP
     public class CharacterHurtbox : MonoBehaviour
     {
         // Owner
-        [SerializeField] private GameObject m_Owner;
-        public GameObject Owner
+        [SerializeField] private BTUCharacterController m_Owner;
+        public BTUCharacterController Owner
         {
             get { return m_Owner; }
         }
@@ -22,7 +22,7 @@ namespace BTUSHMUP
         {
             m_Collider = GetComponent<BoxCollider2D>();
 
-            Assert.IsNotNull(m_Owner, "Owner GameObject reference is missing.");
+            Assert.IsNotNull(m_Owner, "Owner reference is missing.");
             Assert.IsNotNull(m_Collider, "BoxCollider2D component is missing.");
             Assert.IsNotNull(m_FrameData, "CharacterFrameData is not assigned.");
         }

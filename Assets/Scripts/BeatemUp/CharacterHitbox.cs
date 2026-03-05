@@ -1,5 +1,6 @@
 using MoreMountains.CorgiEngine;
 using MoreMountains.Tools;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Assertions;
 
@@ -8,7 +9,7 @@ namespace BTUSHMUP
     public class CharacterHitbox : DamageOnTouch
     {
         // Hitbox Owner
-        [SerializeField] private GameObject m_HitboxOwner;
+        [SerializeField] private BTUCharacterController m_HitboxOwner;
 
         // Frame Data object reference
         [SerializeField] private CharacterFrameData m_FrameData;
@@ -31,16 +32,14 @@ namespace BTUSHMUP
 
         private void Start()
         {
-            Owner = m_HitboxOwner;
+            Owner = m_HitboxOwner.gameObject;
 
-            IgnoreGameObject(m_HitboxOwner);
+            IgnoreGameObject(Owner);
         }
 
-        protected override void Update()
+        // Using FixedUpdate because hitbox is processed too late in Update() and we want to make sure it gets updated before any collision is processed
+        protected void FixedUpdate()
         {
-            // This might not be needed, as we don't use velocity for the hitbox, but just in case we need to do something with it in the future, we can keep it here.
-            // base.Update();
-
             UpdateHitbox();
         }
 
@@ -76,7 +75,7 @@ namespace BTUSHMUP
 
             Assert.IsNotNull(hurtbox, "The collider" + collider.gameObject.name + " doesn't have a CharacterHurtbox component. Make sure all hurtboxes have a CharacterHurtbox component attached.");
 
-            GameObject hurtboxOwner = hurtbox.Owner;
+            GameObject hurtboxOwner = hurtbox.Owner.gameObject;
 
             // if the object we're colliding with is part of our ignore list, we do nothing and exit
             if (_ignoredGameObjects.Contains(collider.gameObject) || _ignoredGameObjects.Contains(hurtboxOwner))
@@ -96,8 +95,8 @@ namespace BTUSHMUP
             OnHit?.Invoke();
 
             // Freeze frames for both the attacker and the target
-            LocalFreezeFrameManager.Instance.TriggerLocalFreezeFrame(m_HitboxOwner, m_FreezeFrameDuration);
-            LocalFreezeFrameManager.Instance.TriggerLocalFreezeFrame(hurtboxOwner, m_FreezeFrameDuration);
+            m_HitboxOwner.TriggerFreezeFrames(m_FreezeFrameDuration);
+            hurtbox.Owner.TriggerFreezeFrames(m_FreezeFrameDuration);
 
             // if what we're colliding with is damageable
             if ((_colliderHealth != null) && (_colliderHealth.enabled))
@@ -112,6 +111,18 @@ namespace BTUSHMUP
             {
                 OnCollideWithNonDamageable();
             }
+        }
+
+        protected override void ApplyDamageCausedKnockback(float damage, List<TypedDamage> typedDamages)
+        {
+            if (!ShouldApplyKnockback(damage, typedDamages))
+            {
+                return;
+            }
+
+            base.ApplyDamageCausedKnockback(damage, typedDamages);
+
+            _collidingCollider.GetComponent<BTUCharacterController>()?.Animator.SetBool("Knockback", true);
         }
     }
 }

@@ -7,14 +7,13 @@ namespace BTUSHMUP
     {
         // Events
         [SerializeField]
-        private UnityEvent OnComboAvailableEvent;
+        private UnityEvent OnEnableCombo;
         [SerializeField]
         private UnityEvent OnAttackAnimationEndEvent;
 
-        // TODO: Only allow combos if the first attack hits an enemy.
-        public void CallComboAvailable()
+        public void CallEnableCombo()
         {
-            OnComboAvailableEvent.Invoke();
+            OnEnableCombo.Invoke();
         }
 
         public void CallAttackAnimationEnd()

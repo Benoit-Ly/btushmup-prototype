@@ -5553,6 +5553,7 @@ GameObject:
   - component: {fileID: 3473679157481896319}
   - component: {fileID: 3027600889641246657}
   - component: {fileID: 6871119155190649829}
+  - component: {fileID: 367707070233992616}
   m_Layer: 13
   m_Name: DummyEnemy
   m_TagString: Untagged
@@ -5624,7 +5625,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.94, y: 1.66}
+  m_Size: {x: 1.46, y: 1.87}
   m_EdgeRadius: 0
 --- !u!50 &7011445015466962196
 Rigidbody2D:
@@ -5930,8 +5931,8 @@ MonoBehaviour:
   CurrentHealth: 0
   TemporarilyInvulnerable: 0
   PostDamageInvulnerable: 0
-  InitialHealth: 300
-  MaximumHealth: 300
+  InitialHealth: 60
+  MaximumHealth: 60
   Invulnerable: 0
   ResetHealthOnEnable: 1
   ImmuneToDamage: 0
@@ -6183,6 +6184,19 @@ MonoBehaviour:
     m_Bits: 264448
   ObstacleDetectionRayOffset: {x: 0, y: 0, z: 0}
   ResetPositionOnDeath: 1
+--- !u!114 &367707070233992616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6793531910572229425}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4971c8f5975326b42888d374c1359375, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BTUSHMUP.BTUCharacterController
+  m_Animator: {fileID: 139215232332477144}
 --- !u!1 &7487728285015075956
 GameObject:
   m_ObjectHideFlags: 0
@@ -6285,14 +6299,14 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 2.56, y: 2.56}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.46, y: 1.99}
+  m_Size: {x: 0.94, y: 1.66}
   m_EdgeRadius: 0
 --- !u!114 &6512041117362786590
 MonoBehaviour:
@@ -6306,5 +6320,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd684140e0b1ee74ca6d214a75f294b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Owner: {fileID: 6793531910572229425}
+  m_Owner: {fileID: 367707070233992616}
   m_FrameData: {fileID: 2855882845128968077}

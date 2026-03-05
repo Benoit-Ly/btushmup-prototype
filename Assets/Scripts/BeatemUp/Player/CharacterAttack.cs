@@ -10,6 +10,9 @@ namespace BTUSHMUP
         // Hitbox reference
         [SerializeField] private CharacterHitbox m_Hitbox;
 
+        // Combo. If true, the player can chain attacks.
+        private bool m_IsCombo = false;
+
         // Input
         Rewired.Player m_PlayerInput;
 
@@ -53,6 +56,7 @@ namespace BTUSHMUP
             if (m_CanAttack)
             {
                 m_CanAttack = false;
+                m_IsCombo = false;
                 m_AttackTriggered = true;
             }
         }
@@ -69,22 +73,29 @@ namespace BTUSHMUP
             }
         }
 
+        public void EnableCombo()
+        {
+            m_IsCombo = true;
+        }
+
         public void OnComboAvailable()
         {
-            m_CanAttack = true;
+            if (m_IsCombo)
+            {
+                m_CanAttack = true;
+            }
         }
 
         public void OnAttackAnimationEnd()
         {
             m_CanAttack = true;
+            m_IsCombo = false;
             MMAnimatorExtensions.UpdateAnimatorBool(_animator, m_AttackStateParameter, false, _character._animatorParameters);
         }
 
         protected override void OnEnable()
         {
             base.OnEnable();
-
-            Debug.Log("Enabling CharacterAttack and subscribing to hitbox events.");
 
             if (m_Hitbox)
             {
