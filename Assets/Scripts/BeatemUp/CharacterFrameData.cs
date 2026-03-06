@@ -15,6 +15,7 @@ namespace BTUSHMUP
 
             public float Damage;
             public bool IsKnockback;
+            public Vector2 KnockbackForce;
 
             public float FreezeFramesDuration;
         }
@@ -43,6 +44,7 @@ namespace BTUSHMUP
             HurtBoxData WorldHurtbox = m_HurtBox;
             WorldHurtbox.Position = transform.TransformPoint(m_HurtBox.Position);
             WorldHurtbox.Size = transform.TransformVector(m_HurtBox.Size);
+            WorldHurtbox.Size.x = Mathf.Abs(WorldHurtbox.Size.x); // Ensure size is positive, in case of flipping
 
             return WorldHurtbox;
         }
@@ -52,6 +54,7 @@ namespace BTUSHMUP
             HitBoxData WorldHitbox = m_HitBox;
             WorldHitbox.Position = transform.TransformPoint(m_HitBox.Position);
             WorldHitbox.Size = transform.TransformVector(m_HitBox.Size);
+            WorldHitbox.Size.x = Mathf.Abs(WorldHitbox.Position.x); // Ensure size is positive, in case of flipping
 
             return WorldHitbox;
         }

@@ -56,5 +56,10 @@ namespace BTUSHMUP
 
             m_FreezeFrameDuration = duration / 1000f;
         }
+
+        public bool IsInFreezeFrames()
+        {
+            return m_FreezeFrameDuration > 0f;
+        }
     }
 }

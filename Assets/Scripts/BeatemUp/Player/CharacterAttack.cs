@@ -25,12 +25,17 @@ namespace BTUSHMUP
         private bool m_AttackTriggered = false;
         private bool m_CanAttack = true;
 
+        // Components
+        private BTUCharacterController m_CharacterController;
+
         protected override void Initialization()
         {
             base.Initialization();
+            m_CharacterController = GetComponent<BTUCharacterController>();
             m_PlayerInput = Rewired.ReInput.players.GetPlayer(0);
 
             Assert.IsNotNull(m_PlayerInput);
+            Assert.IsNotNull(m_CharacterController);
         }
 
         protected override void InitializeAnimatorParameters()
@@ -53,7 +58,7 @@ namespace BTUSHMUP
 
         private void Attack()
         {
-            if (m_CanAttack)
+            if (m_CanAttack && !m_CharacterController.IsInFreezeFrames())
             {
                 m_CanAttack = false;
                 m_IsCombo = false;

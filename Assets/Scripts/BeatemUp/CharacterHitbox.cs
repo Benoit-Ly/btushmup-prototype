@@ -53,6 +53,7 @@ namespace BTUSHMUP
             MinDamageCaused = scaledHitBox.Damage;
             MaxDamageCaused = scaledHitBox.Damage;
             DamageCausedKnockbackType = scaledHitBox.IsKnockback ? KnockbackStyles.SetForce : KnockbackStyles.NoKnockback;
+            DamageCausedKnockbackForce = scaledHitBox.KnockbackForce;
 
             if (m_Collider.enabled)
             {
