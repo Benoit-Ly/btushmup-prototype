@@ -79,11 +79,11 @@ namespace BTUSHMUP
         private void LateUpdate()
         {
             // Smoothly transition camera heights
-            m_SHMUPCurrentHeight = Mathf.Lerp(m_SHMUPCurrentHeight, m_SHMUPTargetHeight, Time.deltaTime * m_TransitionSpeed);
-            m_BTUCurrentHeight = Mathf.Lerp(m_BTUCurrentHeight, m_BTUTargetHeight, Time.deltaTime * m_TransitionSpeed);
+            m_SHMUPCurrentHeight = UpdateCameraLerp(m_SHMUPCurrentHeight, m_SHMUPTargetHeight);
+            m_BTUCurrentHeight = UpdateCameraLerp(m_BTUCurrentHeight, m_BTUTargetHeight);
 
-            m_SHMUPCurrentSize = Mathf.Lerp(m_SHMUPCurrentSize, m_SHMUPTargetSize, Time.deltaTime * m_TransitionSpeed);
-            m_BTUCurrentSize = Mathf.Lerp(m_BTUCurrentSize, m_BTUTargetSize, Time.deltaTime * m_TransitionSpeed);
+            m_SHMUPCurrentSize = UpdateCameraLerp(m_SHMUPCurrentSize, m_SHMUPTargetSize);
+            m_BTUCurrentSize = UpdateCameraLerp(m_BTUCurrentSize, m_BTUTargetSize);
 
             // Make sure the BTU Camera pushes the SHMUP camera upwards when it appears
             float SHMUPCameraYPosition = Mathf.Max((1f - m_FocusedHeight) / 2f, m_BTUCurrentHeight);
@@ -97,6 +97,20 @@ namespace BTUSHMUP
             newBTURect.height = m_BTUCurrentHeight;
             m_BTUCamera.rect = newBTURect;
             m_BTUCamera.orthographicSize = m_BTUCurrentSize;
+        }
+
+        private float UpdateCameraLerp(float startValue, float targetValue)
+        {
+            if (Mathf.Approximately(startValue, targetValue))
+                return targetValue;
+
+            float returnValue = Mathf.Lerp(startValue, targetValue, Time.deltaTime * m_TransitionSpeed);
+            float errorDiff = Mathf.Abs(targetValue - returnValue);
+
+            if (errorDiff < 0.01f)
+                return targetValue;
+
+            return returnValue;
         }
 
         public void EnableBTUCameraAtPosition(Vector2 position)
